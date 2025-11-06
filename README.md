@@ -91,6 +91,9 @@ From the query results, copy the **source_id** value.
 
 After reviewing the transcript in Retell, it was discovered that the reporter (Muglilan) was testing through **web calls** rather than actual phone calls.
 
+<img width="3456" height="1912" alt="image" src="https://github.com/user-attachments/assets/156d1979-6d1e-4716-a771-9666037a95cc" />
+
+
 ### Key Finding
 
 **Web calls initiated for testing purposes do not populate the analytics dashboard.** This is expected behavior because:
